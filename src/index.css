@@ -1,0 +1,133 @@
+/* ============================================================
+   全局样式与主题变量（浅色 / 暗色）
+   ============================================================ */
+:root,
+[data-theme='light'] {
+  --bg-page: #f5f6fa;
+  --header-bg: rgba(255, 255, 255, 0.86);
+  --footer-bg: #eef0f6;
+  --hero-bg: #ffffff;
+  --card-bg: #ffffff;
+  --border-color: #e5e7f0;
+  --text-primary: #1f2430;
+  --text-secondary: #5b6474;
+  --text-tertiary: #8b93a3;
+  --color-primary: #4f46e5;
+  --color-primary-hover: #4338ca;
+  --color-primary-soft: rgba(79, 70, 229, 0.08);
+  --tag-bg: #f0f1f7;
+  --code-bg: #f0f1f7;
+  --code-text: #c41d7f;
+  --code-block-bg: #1e1e2e;
+  --code-block-text: #e4e4e7;
+}
+
+[data-theme='dark'] {
+  --bg-page: #0f1115;
+  --header-bg: rgba(17, 19, 25, 0.86);
+  --footer-bg: #0c0e12;
+  --hero-bg: #15171f;
+  --card-bg: #181a22;
+  --border-color: #2a2d3a;
+  --text-primary: #e8eaf0;
+  --text-secondary: #a9b0bf;
+  --text-tertiary: #7c8494;
+  --color-primary: #818cf8;
+  --color-primary-hover: #a5b4fc;
+  --color-primary-soft: rgba(129, 140, 248, 0.14);
+  --tag-bg: #232633;
+  --code-bg: #232633;
+  --code-text: #f0abfc;
+  --code-block-bg: #10121a;
+  --code-block-text: #e4e4e7;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  background: var(--bg-page);
+  color: var(--text-primary);
+  font-family: 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', system-ui, -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+a {
+  text-decoration: none;
+}
+
+::selection {
+  background: rgba(79, 70, 229, 0.22);
+}
+
+/* ---------- 布局 ---------- */
+.app-layout {
+  min-height: 100vh;
+  background: var(--bg-page) !important;
+}
+
+.app-content {
+  flex: 1;
+  background: var(--bg-page);
+  transition: background-color 0.3s ease;
+}
+
+/* ---------- 页面通用标题 ---------- */
+.page-header {
+  margin-bottom: 22px;
+}
+
+.page-title {
+  margin: 0 0 8px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 26px;
+  font-weight: 800;
+  letter-spacing: 0.5px;
+  color: var(--text-primary);
+}
+
+.page-desc {
+  margin: 0;
+  color: var(--text-secondary);
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+/* ---------- 动画 ---------- */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

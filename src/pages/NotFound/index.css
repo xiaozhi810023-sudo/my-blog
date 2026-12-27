@@ -1,0 +1,16 @@
+.not-found-page {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 64px 24px;
+  animation: fadeInUp 0.45s ease both;
+}
+
+.not-found-page .ant-result-title {
+  color: var(--text-primary);
+  font-size: 56px;
+  font-weight: 800;
+}
+
+.not-found-page .ant-result-subtitle {
+  color: var(--text-secondary);
+}

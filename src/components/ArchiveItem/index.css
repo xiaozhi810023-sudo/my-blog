@@ -1,0 +1,64 @@
+.archive-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 4px 0;
+  min-width: 0;
+}
+
+.archive-item-date {
+  flex-shrink: 0;
+  width: 48px;
+  font-size: 13px;
+  font-variant-numeric: tabular-nums;
+  color: var(--text-tertiary);
+}
+
+.archive-item-title {
+  flex: 1;
+  min-width: 0;
+  color: var(--text-primary);
+  font-size: 15px;
+  font-weight: 500;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  transition: color 0.2s ease;
+}
+
+.archive-item-title:hover {
+  color: var(--color-primary);
+}
+
+.archive-item-meta {
+  flex-shrink: 0;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.archive-item-tag {
+  margin-inline-end: 0;
+}
+
+.archive-item-author {
+  font-size: 12px;
+  color: var(--text-tertiary);
+  white-space: nowrap;
+}
+
+@media (max-width: 576px) {
+  .archive-item {
+    flex-wrap: wrap;
+    row-gap: 4px;
+  }
+
+  .archive-item-title {
+    flex-basis: calc(100% - 60px);
+    white-space: normal;
+  }
+
+  .archive-item-meta {
+    padding-left: 60px;
+  }
+}
